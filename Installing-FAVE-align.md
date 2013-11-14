@@ -4,4 +4,4 @@ FAVE-align has two major dependencies: HTK and sox. See the relevant pages
   * [OS X](HTK on OS X)
  
 * [[sox]]
-   *[OS X](sox on OS X)
+  * [OS X](sox on OS X)
