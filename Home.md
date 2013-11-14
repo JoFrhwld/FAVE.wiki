@@ -1,10 +1,10 @@
 Welcome to the FAVE wiki!
 
-# Fave-align
+# FAVE-align
 
 * [[Installing FAVE-align]]
 * [[Using FAVE-align]]
 
-# Fave-extract
+# FAVE-extract
 * [[Installing FAVE-extract]]
 * [[Using FAVE-extract]]
