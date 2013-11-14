@@ -3,7 +3,7 @@ The process, in four parts are:
 
 1. [[Command Line Tools | htk-on-os-x#command-line-tools]]
 2. [[X11 | htk-on-os-x#x11]]
-3. [[Downloading and fixing HTK | htk-on-os-x#downloading-and-fixing-HTK]]
+3. [[Downloading and fixing HTK | htk-on-os-x#downloading-and-fixing-htk]]
 4. [[Installing HTK | htk-on-os-x#installing-htk]]
 
 ## Command line Tools
