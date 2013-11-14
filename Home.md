@@ -2,9 +2,9 @@ Welcome to the FAVE wiki!
 
 # Fave-align
 
-* [[Installing Fave-align]]
-* [[Using Fave-align]]
+* [[Installing FAVE-align]]
+* [[Using FAVE-align]]
 
 # Fave-extract
-* [[Installing Fave-extract]]
-* [[Using Fave-extract]]
+* [[Installing FAVE-extract]]
+* [[Using FAVE-extract]]
