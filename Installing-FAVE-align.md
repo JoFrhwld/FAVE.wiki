@@ -5,6 +5,6 @@ FAVE-align has two major dependencies: HTK and sox. See the relevant pages
   * [[Windows | htk-on-windows]]
  
 * [[SoX]]
-  * [[OS X | [[sox-on-os-x]]
+  * [[OS X | sox-on-os-x]]
   * [[Windows | sox-on-windows]]
 
