@@ -1,4 +1,4 @@
-HTK the HTK toolkit is required for FAVE-align to work. Its installation instructions are operation specific, so see the relevant wiki page for your system.
+HTK the HTK toolkit is required for FAVE-align to work. Its installation instructions are operating system specific, so see the relevant wiki page for your system.
 
 * [OS X](HTK on OS X)
 * [Windows](HTK on Windows)
