@@ -14,7 +14,7 @@ After that, visit http://htk.eng.cam.ac.uk/download.shtml, and download the HTK 
 
 ## Fixing HTK Source
 
-In the htk directory, navigate to htk/HTKLib, and open the file HRec.c in a plain text editor.
+In the `htk` directory, navigate to `htk/HTKLib`, and open the file HRec.c in a plain text editor.
 Find the line 1626 which reads
 
     if (dur<=0 && labid != splabid) HError(8522,"LatFromPaths: Align  have dur<=0");
