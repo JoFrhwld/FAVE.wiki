@@ -1,7 +1,10 @@
 FAVE-align has two major dependencies: HTK and sox. See the relevant pages
 
 * [[HTK 3.4.1]]
-  * [OS X](HTK on OS X)
+  * [[OS X | htk-on-os-x]]
+  * [[Windows | htk-on-windows]]
  
-* [[sox]]
-  * [OS X](sox on OS X)
+* [[SoX]]
+  * [[OS X | [[sox-on-os-x]]
+  * [[Windows | sox-on-windows]]
+
