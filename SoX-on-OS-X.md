@@ -21,7 +21,7 @@ Open the file:
 
 Add the following line to the end of the file.
 
-    PATH=$PATH:/Applications/sox-14.4.1
+    export PATH=$PATH:/Applications/sox-14.4.1
 
 If you put the SoX folder in a directory other than `/Applications`, change this line accordingly.
 Save and close `.bash_login`
