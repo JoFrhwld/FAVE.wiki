@@ -1,0 +1,1 @@
+The FAVE toolkit (both FAVE-align and FAVE-extract) consists mostly of Python scripts. As such, you should download and install Python 2.x. Here is a link to where you can download and install the version of Python 2.7.6 appropriate for your operating system. http://www.python.org/download/releases/2.7.6
