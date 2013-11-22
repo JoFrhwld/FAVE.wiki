@@ -1,8 +1,4 @@
-## Downloading SoX
-
-You can find binaries and installers for [SoX](http://sox.sourceforge.net/) on [its sourceforge downloads page](http://sourceforge.net/projects/sox/files/sox/)
-The current version the last time this page was updated was 14.4.1.
-Download the version of SoX appropriate for your system.
+After downloading Praat from its website (http://www.fon.hum.uva.nl/praat/), you'll need to add Praat to your path so that FAVE-extract can make use of it.
 
 ## Adding SoX to your path
 
