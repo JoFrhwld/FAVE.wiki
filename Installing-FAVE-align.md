@@ -10,6 +10,7 @@ FAVE-align has two major dependencies: HTK and sox. See the relevant pages
   * [[OS X | sox-on-os-x]]
   * [[Windows | sox-on-windows]]
 
+* [[Python]]
 
 ## Downloading FAVE-align
 
