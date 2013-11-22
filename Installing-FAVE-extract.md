@@ -10,4 +10,6 @@ Dependencies
 * [[ OS X | praat-on-os-x]]
 * [[ Windows | praat-on-windows]]
 
+[[Python]]
+
 [[numpy]]
