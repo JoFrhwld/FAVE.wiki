@@ -8,3 +8,4 @@ Welcome to the FAVE wiki!
 # FAVE-extract
 * [[Installing FAVE-extract]]
 * [[Using FAVE-extract]]
+* [[Troubleshooting FAVE-extract]]
