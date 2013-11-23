@@ -1,5 +1,7 @@
 ## Downloading Praat
-For FAVE-extract to use Praat, you'll need to download the praatcon executable from the [Praat for Windows](http://www.fon.hum.uva.nl/praat/download_win.html) page under the heading **The console Praat** (the regular version of Praat, at the top of the page, won't work with FAVE). The current version the last time this page was updated was `praatcon5359_win64`. If you're not sure whether you need the win32 or win64 version, download the win32 version. Unzip it into a directory that won't change (so the Desktop may not be a good choice - maybe in a C:\Users\YourUserName\Praatcon folder). After unzipping praatcon.exe, you'll need to add this directory to your path so that FAVE-extract can make use of it.
+For FAVE-extract to use Praat, you'll need to download the praatcon executable from the [Praat for Windows](http://www.fon.hum.uva.nl/praat/download_win.html) page under the heading **The console Praat** (the regular version of Praat, at the top of the page, won't work with FAVE). The current version the last time this page was updated was `praatcon5359_win64`. If you're not sure whether you need the win32 or win64 version, download the win32 version.
+
+Unzip it into a directory that won't change (so the Desktop may not be a good choice - maybe in a C:\Users\YourUserName\Praatcon folder). After unzipping praatcon.exe, you'll need to add this directory to your path so that FAVE-extract can make use of it.
 
 ## Adding Praat to your path
 Open a command prompt by pressing the Windows key and typing `cmd.exe` (on Vista or later), or by choosing "Run" from the Start Menu and type `cmd` (on earlier versions).
