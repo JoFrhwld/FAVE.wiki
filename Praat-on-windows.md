@@ -10,7 +10,7 @@ Type `path` into the command prompt and it should return your PATH variable (`PA
 
 `set PATH=%PATH%;C:\Users\YourUserName\Praatcon`
 
-Type `path` again, and it should return the same list of directories as before, but with the string `;C:\Users\YourUserName\Praatcon` added to the very end. If it returns anything else (e.g., if it only returns the Praatcon directory), **don't** proceed to the next step. If it returns the same list plus the Praatcon directory, you can add Praat permanently by using the `setx` command instead of `set`:
+Type `path` again, and it should return the same list of directories as before, but with the string `;C:\Users\YourUserName\Praatcon` added to the very end. If it returns anything else (e.g., if it only returns the Praatcon directory), **don't** proceed to the next step (close the command prompt window and start over). If it returns the same list plus the Praatcon directory, you can add Praat permanently by using the `setx` command instead of `set`:
 
 `setx PATH=%PATH%;C:\Users\YourUserName\Praatcon`
 
