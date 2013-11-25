@@ -9,7 +9,6 @@ For more information on the specifics of our method, see
 
 For more on the installation and use of FAVE-extract, see 
 
-# [[FAVE-extract]]
 * [[Installing FAVE-extract]]
 * [[Using FAVE-extract]]
 * [[Troubleshooting FAVE-extract]]
