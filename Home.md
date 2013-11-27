@@ -11,3 +11,9 @@ Both FAVE-align and FAVE-extract are a collection of Python scripts. As such, yo
 * [[Installing FAVE-extract]]
 * [[Using FAVE-extract]]
 * [[Troubleshooting FAVE-extract]]
+
+# FAVE support
+
+If you have any questions, or useful comments to make about FAVE, please post them to the FAVE users' group: https://groups.google.com/forum/#!forum/fave-users
+
+
