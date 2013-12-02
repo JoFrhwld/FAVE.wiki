@@ -16,4 +16,13 @@ Both FAVE-align and FAVE-extract are a collection of Python scripts. As such, yo
 
 If you have any questions, or useful comments to make about FAVE, please post them to the FAVE users' group: https://groups.google.com/forum/#!forum/fave-users
 
+## FAVErtools R package
+
+There is an R package called [FAVErtools](https://github.com/JoFrhwld/FAVErtools) which mostly contains functions for reading Plotnik and FAVE files into R.
+To install in R:
+
+    library(devtools)
+    install_github("FAVErtools", "JoFrhwld")
+
+See `?FAVErtools` or the [FAVErtools](https://github.com/JoFrhwld/FAVErtools) README for more information.
 
