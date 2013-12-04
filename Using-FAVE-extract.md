@@ -16,7 +16,7 @@ The user can modify their values by creating a config file; otherwise, default v
 To use a config file, use the argument `--config=` followed by the name of the config file.
 For example, to load a configuration file named 'config.txt' located in the current directory, type:
 
-    python bin/extractFormants.py --config=config.txt filename.wav filename.TextGrid outputFile`
+    python bin/extractFormants.py --config=config.txt filename.wav filename.TextGrid outputFile
 
 The syntax of the config file is as follows:
 
