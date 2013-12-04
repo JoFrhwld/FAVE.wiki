@@ -1,4 +1,4 @@
-Currently, FAVE-extract is set up so that it must be run from the main directory of the FAVE-extract package.  
+Currently, FAVE-extract is set up so that it must be run from the main directory of the FAVE-extract package.
 To run FAVE-extract, three arguments are required:  
 
 * the WAV file containing the speech data, 
@@ -11,9 +11,10 @@ So, in the directory `FAVE-extract`, type:
 
 ## Adjusting Configuration Options
 
-There are many configuration parameters that can alter the behavior of extractFormants.  
-The user can modify their values by creating a config file; otherwise, default values will be set internally.  
-To use a config file, use the argument `--config=` followed by the name of the config file.  For example, to load a configuration file named 'config.txt' located in the current directory, type:
+There are many configuration parameters that can alter the behavior of extractFormants.
+The user can modify their values by creating a config file; otherwise, default values will be set internally.
+To use a config file, use the argument `--config=` followed by the name of the config file.
+For example, to load a configuration file named 'config.txt' located in the current directory, type:
 
     python bin/extractFormants.py --config=config.txt filename.wav filename.TextGrid outputFile`
 
