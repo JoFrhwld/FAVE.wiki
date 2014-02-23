@@ -77,7 +77,7 @@ In the htk directory, navigate to htk>HTKLib, and open the file HRec.c in a plai
 
 ![hrec](https://raw.github.com/JoFrhwld/FAVE/dev/FAVE-align/readme_img/HTKLib-3.png)
 
-Find the line 1626 which reads
+Find the line 1650 which reads
 
     if (dur<=0 && labid != splabid) HError(8522,"LatFromPaths: Align have dur<=0 ");
 
