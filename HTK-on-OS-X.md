@@ -79,14 +79,14 @@ In the htk directory, navigate to htk>HTKLib, and open the file HRec.c in a plai
 
 Find the line 1626 which reads
 
-    if (dur<=0 && labid != splabid) HError(8522,"LatFromPaths: Align  have dur<=0");
+    if (dur<=0 && labid != splabid) HError(8522,"LatFromPaths: Align have dur<=0 ");
 
-![htk edit](https://raw.github.com/JoFrhwld/FAVE/dev/FAVE-align/readme_img/htk_edit.png)
-
+Note, this is the *second* instance of this if statement.
+You can tell that you're changing the right line because this one has a space between `0` and the final quote, while the wrong line has two spaces between `Align` and `have`.
 `labid` in this line should be changed to `labpr`.
 It should look like this:
 
-    if (dur<=0 && labpr != splabid) HError(8522,"LatFromPaths: Align  have dur<=0");
+    if (dur<=0 && labpr != splabid) HError(8522,"LatFromPaths: Align have dur<=0 ");
 
 ### Installing HTK
 
