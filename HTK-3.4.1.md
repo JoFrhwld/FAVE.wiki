@@ -15,14 +15,14 @@ After that, visit http://htk.eng.cam.ac.uk/download.shtml, and download the HTK 
 ## Fixing HTK Source
 
 In the `htk` directory, navigate to `htk/HTKLib`, and open the file HRec.c in a plain text editor.
-Find the line 1626 which reads
+Find the line 1650 which reads
 
-    if (dur<=0 && labid != splabid) HError(8522,"LatFromPaths: Align  have dur<=0");
+    if (dur<=0 && labid != splabid) HError(8522,"LatFromPaths: Align have dur<=0 ");
 
 ![htk edit](https://raw.github.com/JoFrhwld/FAVE/dev/FAVE-align/readme_img/htk_edit.png)
 
 `labid` in this line should be changed to `labpr`.
 It should look like this:
 
-    if (dur<=0 && labpr != splabid) HError(8522,"LatFromPaths: Align  have dur<=0");
+    if (dur<=0 && labpr != splabid) HError(8522,"LatFromPaths: Align have dur<=0 ");
 
