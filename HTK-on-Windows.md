@@ -63,16 +63,12 @@ Once you're in the `htk` directory, type these commands to compile HTK:
     mkdir bin.win32
     cd HTKLib
     nmake /f htk_htklib_nt.mkf all
-    cd ..
-    cd HTKTools
+    cd ../HTKTools
     nmake /f htk_htktools_nt.mkf all
-    cd ..
-    cd HLMLib
+    cd ../HLMLib
     nmake /f htk_hlmlib_nt.mkf all
-    cd ..
-    cd HLMTools
+    cd ../HLMTools
     nmake /f htk_hlmtools_nt.mkf all
-    cd ..
 
 ## Adding HTK to your PATH
 
