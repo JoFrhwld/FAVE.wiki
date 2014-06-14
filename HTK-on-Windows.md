@@ -29,11 +29,20 @@ On Windows XP, you'll need to install the [Windows XP SP2 Support Tools](http://
 In the command prompt, type `vcvars32` and press enter. It should run for a few seconds and return nothing.
 
 #### Troubleshooting
-If you get the error message: `'vcvars32' is not recognized as an internal or external command, operable program or batch file.`, be sure that you added the correct VC\bin directory to your PATH.
 
-If you get the error message: `ERROR: Cannot determine the location of the VS Common Tools folder.`, then you need to add `C:/Windows/System32` to your PATH environment variable. Type `reg /?` to be sure that it worked --- it should return usage instructions, and not a `is not recognized` error.
+If `vcvars32` returns an error message:
 
-If you get the error message: `\Microsoft was unexpected at this time.` (or another `was unexpected at this time` message), then there are [double-quoted paths in your PATH variable](http://www.blinnov.com/en/2010/06/04/microsoft-was-unexpected-at-this-time/), and you need to remove the quotes. The easiest way to do this on Windows 7 is to click the Start Menu, right-click Computer, and select Properties. On the left sidebar, click `Advanced System Settings`, choose the `Advanced` tab, then click `Environment Variables...` at the bottom.
+##### 'vcvars32' is not recognized as an internal or external command, operable program or batch file.
+
+Be sure that you added the correct VC\bin directory to your PATH.
+
+##### ERROR: Cannot determine the location of the VS Common Tools folder.`
+
+You'll need to add `C:/Windows/System32` to your PATH environment variable. Type `reg /?` to be sure that it worked --- it should return usage instructions, and not a `is not recognized` error.
+
+##### \Microsoft was unexpected at this time. (or another ***was unexpected at this time*** message)
+
+There might be [double-quoted paths in your PATH variable](http://www.blinnov.com/en/2010/06/04/microsoft-was-unexpected-at-this-time/) --- you'll need to remove the quotes. The easiest way to do this on Windows 7 is to click the Start Menu, right-click Computer, and select Properties. On the left sidebar, click `Advanced System Settings`, choose the `Advanced` tab, then click `Environment Variables...` at the bottom.
 
 There are two places you need to check. In the top section (`User variables`), select the `Path` variable, and then click `Edit...`. A box will pop up with two fields. Look through the `Variable value` field for directory paths that are surrounded by double-quotes (e.g., `"C:\Program Files (x86)\sox-14-4-1"`). Remove the double-quotes surrounding these paths, but **don't change anything else**. Press OK to close the box. In the bottom section (`System variables`), scroll down and click on the `Path` variable there, then click ``Edit...`` and remove any double-quotes surrounding any of the directory paths in the `Variable value` field. **Be careful not to change anything else.** Press OK to close the variable box, then again to close `Environment variables`, and then again to close `System Properties`.
 
