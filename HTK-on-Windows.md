@@ -36,7 +36,7 @@ If `vcvars32` returns an error message:
 
 Be sure that you added the correct VC\bin directory to your PATH.
 
-##### ERROR: Cannot determine the location of the VS Common Tools folder.`
+##### ERROR: Cannot determine the location of the VS Common Tools folder.
 
 You'll need to add `C:/Windows/System32` to your PATH environment variable. Type `reg /?` to be sure that it worked --- it should return usage instructions, and not a `is not recognized` error.
 
