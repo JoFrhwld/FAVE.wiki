@@ -6,6 +6,8 @@ Here is more detail on each step:
 
 First, you'll need to install Microsoft Visual Studio. This can be downloaded from [Microsoft](http://www.visualstudio.com/downloads/download-visual-studio-vs). Choose ``Microsoft Visual Studio Professional 2013 with Update 2`` (as of June 14, 2014). There is a 30-day or 90-day trial available, or if you are a student with a .edu email address, you can also [register and download it for free](https://www.dreamspark.com/Product/Product.aspx?productid=72&cmpid=W_VS_DSV_DS_728x90_ENG) on the same site.
 
+* (November 2014) Visual Studio is now available free to everyone [here](http://www.visualstudio.com/)
+
 ### Adding Visual Studio to your PATH
 
 Next, you need to add Visual Studio to your PATH environment variable.
