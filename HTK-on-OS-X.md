@@ -52,12 +52,7 @@ A graphical representation:
 ![download3](https://raw.github.com/JoFrhwld/FAVE/dev/FAVE-align/readme_img/developer_downloads3.png)
 
 
-
-## X11
-
-Go to http://xquartz.macosforge.org/, download XQuartz from there and install it using the installer.
-
-## Downloading and Fixing HTK
+## Downloading HTK
 
 
 ### Download HTK
@@ -71,26 +66,6 @@ After that, visit http://htk.eng.cam.ac.uk/download.shtml, and download the HTK 
 
 After downloading HTK, unpack the `.tar.gz` file, which will unpack into a directory called "htk".
 
-### Fixing HTK Source
-
-In the htk directory, navigate to htk>HTKLib, and open the file HRec.c in a plain text editor.
-
-![hrec](https://raw.github.com/JoFrhwld/FAVE/dev/FAVE-align/readme_img/HTKLib-3.png)
-
-Find the line 1650 which reads
-
-    if (dur<=0 && labid != splabid) HError(8522,"LatFromPaths: Align have dur<=0 ");
-
-Note, this is the *second* instance of this if statement.
-You can tell that you're changing the right line because this one has a space between `0` and the final quote, while the wrong line has two spaces between `Align` and `have`.
-`labid` in this line should be changed to `labpr`.
-It should look like this:
-
-    if (dur<=0 && labpr != splabid) HError(8522,"LatFromPaths: Align have dur<=0 ");
-
-### Installing HTK
-
-Nearly there!
 Now, open the Terminal application, and navigate to the htk, folder, which is probably in your Downloads.
 
     cd ~/Downloads/htk
