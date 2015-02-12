@@ -18,3 +18,17 @@ You'll then be presented with a screen that asks you to select packages to insta
 ![select packages](http://i.imgur.com/9PLtCR0.png)
 
 You can search for the packages to be installed by name in the search bar. Some of these searches might return multiple results, but we want to install only the packages that match exactly in name. For example, the screenshot above shows the search for `make`, but we only want to install the package called `make`, which is then followed by the description `The GNU version of the 'make' utility`.
+
+### How to select a package:
+
+To select a package to be installed, click on `Skip` once so that version number is displayed.
+
+### Packages to Select:
+
+- gcc-core
+- gcc-g++
+- make
+- git
+- python-numpy
+
+Click on "Next", and make sure that the option to install dependencies is selected.
