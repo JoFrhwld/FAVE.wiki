@@ -12,7 +12,7 @@ FAVE-extract has a few dependencies you'll need to install before you can use it
 
 * [[ OS X | praat-on-os-x]]
 * [[ Windows | praat-on-windows]]
-* [[ Windows | praat-on-cygwin]]
+* [[ Windows-cygwin | praat-on-cygwin]]
 
 [[Python]]
 
