@@ -1,3 +1,5 @@
+[[Home]]
+
 This page contains information for the initial customization necessary for using the FAVE suite in Cygwin.
 
 ## Step 1: Download Cygwin
