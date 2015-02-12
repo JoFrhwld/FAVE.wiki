@@ -97,8 +97,8 @@ Now, open the Terminal application, and navigate to the htk, folder, which is pr
 
 Now run the following lines of code
 
-    export CPPFLAGS=-I/opt/X11/include
-    ./configure
+    export CPPFLAGS=-UPHNALG
+    configure --without-x --disable-hslab
     make all
     sudo make install
 
