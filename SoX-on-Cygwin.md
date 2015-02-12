@@ -1,3 +1,5 @@
+If you haven't already you should visit [[Downloading and Configuring Cygwin]]
+
 ## Downloading SoX
 You can find binaries and installers for [SoX](http://sox.sourceforge.net/) on [its sourceforge downloads page](http://sourceforge.net/projects/sox/files/sox/)
 The current version the last time this page was updated was 14.4.1.
