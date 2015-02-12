@@ -6,11 +6,13 @@ FAVE-extract has a few dependencies you'll need to install before you can use it
 
 * [[ OS X | sox-on-os-x]]
 * [[ Windows | sox-on-windows]]
+* [[ Windows-cygwin | sox-on-cygwin]]
 
 [[Praat]]
 
 * [[ OS X | praat-on-os-x]]
 * [[ Windows | praat-on-windows]]
+* [[ Windows | praat-on-cygwin]]
 
 [[Python]]
 
