@@ -1,4 +1,4 @@
-[[Home]]
+If you haven't already you should visit [[Downloading and Configuring Cygwin]]
 
 ## Download HTK
 
