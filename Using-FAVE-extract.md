@@ -100,6 +100,22 @@ Recode the CMU transcription assuming a Philadelphia sound system.
 
 Here is a list of all of the configuration parameters that can be set by the user in the config file, along with their possible values and the default value that is set internally (the default value is listed first surrounded by asterisks).
 
+
+Parameter | default (other) | Description
+---------| ---------------|------------
+`--candidates` | |          Return all candidate measurements in output
+`--case` | `upper` (`lower`) | Return word transcriptions in specified case.
+`--covariances` | `covs.txt` |  covariances, required for mahalanobis method
+`--formantPredictionMethod` | `mahalanobis` (`default`)  | Formant prediction method
+`--maxFormant` | `5000` | changed if using mahalanobis method
+`--means` | `means.txt` | mean values, required for mahalanobis method
+`--measurementPointMethod` | `faav` (`fourth,third,mid,lennig,anae,maxint`) | Method for determining measurement point
+`--minVowelDuration` | 0.05 | Minimum duration in seconds, below which vowels won't be analyzed.
+`--multipleFiles` | |Interpret positional arguments as files of listed .wav, .txt and output files.
+`--nFormants` | `5` | Specify the order of the LPC analysis to be conducted
+`--noOutputHeader` |  |    Don't include output header in text output.
+
+
 ```
   --candidates          Return all candidate measurements in output
   --case {lower,upper}  Return word transcriptions in specified case.
