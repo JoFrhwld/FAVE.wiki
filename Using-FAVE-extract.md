@@ -135,5 +135,11 @@ Parameter | Value: default (other) | Description
 Default stopwords are: 
 
 ```
-"AND", "BUT", "FOR", "HE", "HE'S", "HUH", "I", "I'LL", "I'M", "IS", "IT", "IT'S", "ITS", "MY", "OF", "OH", "SHE", "SHE'S", "THAT", "THE", "THEM", "THEN", "THERE", "THEY", "THIS", "UH", "UM", "UP", "WAS", "WE", "WERE", "WHAT", "YOU"
+"AND", "BUT", "FOR", "HE", 
+"HE'S", "HUH", "I", "I'LL", 
+"I'M", "IS", "IT", "IT'S", "ITS", 
+"MY", "OF", "OH", "SHE", "SHE'S", 
+"THAT", "THE", "THEM", "THEN", "THERE", 
+"THEY", "THIS", "UH", "UM", "UP", 
+"WAS", "WE", "WERE", "WHAT", "YOU"
 ```
