@@ -13,11 +13,11 @@ Download `sox-14.4.1-macosx.zip` from the Sourceforge page, unzip it, and put th
 Look towards the top of the list for a file called `.bash_login` or `.bash_profile`.
 If there isn't one, you can create it by typing
 
-    touch .bash_login
+    touch .bash_profile
 
 Open the file:
     
-    open .bash_login
+    open .bash_profile
 
 Add the following line to the end of the file.
 
