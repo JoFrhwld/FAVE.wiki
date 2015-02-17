@@ -13,14 +13,19 @@ So, in the directory `FAVE-extract`, type:
 
 There are many configuration parameters that can alter the behavior of extractFormants.
 The user can modify their values by creating a config file; otherwise, default values will be set internally.
+You can call the config file anything, but conventionally it will be called `config.txt`.
+To pass the config options to `extractFormants.py`, add `+config.txt` to the call.
+Any option you set in the config file could also be passed as flags to the call.
 To use a config file, use the argument `--config=` followed by the name of the config file.
-For example, to load a configuration file named 'config.txt' located in the current directory, type:
 
-    python bin/extractFormants.py --config=config.txt filename.wav filename.TextGrid outputFile
+    python bin/extractFormants.py +config.txt filename.wav filename.TextGrid outputFile
 
 The syntax of the config file is as follows:
 
-`parameter=value`
+```
+--flag
+value
+```
 
 I.e., each line contains first the name of the configuration parameter, then '=', then the value that this parameter should take.
 
