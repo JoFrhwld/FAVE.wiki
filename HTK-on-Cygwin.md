@@ -24,6 +24,6 @@ This will create a new directory called `htk`. Change into this new directory li
 You can then install HTK with these following lines of code:
 
     export CPPFLAGS=-UPHNALG
-    ./configure --without-x --disable-hslab --disable-hlmtools
+    ./configure --without-x --disable-hslab --disable-hlmtools --build=i686-pc-cygwin
     make all
     make install
