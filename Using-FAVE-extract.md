@@ -16,7 +16,6 @@ The user can modify their values by creating a config file; otherwise, default v
 You can call the config file anything, but conventionally it will be called `config.txt`.
 To pass the config options to `extractFormants.py`, add `+config.txt` to the call.
 Any option you set in the config file could also be passed as flags to the call.
-To use a config file, use the argument `--config=` followed by the name of the config file.
 
     python bin/extractFormants.py +config.txt filename.wav filename.TextGrid outputFile
 
@@ -102,38 +101,61 @@ Recode the CMU transcription assuming a Philadelphia sound system.
 Here is a list of all of the configuration parameters that can be set by the user in the config file, along with their possible values and the default value that is set internally (the default value is listed first surrounded by asterisks).
 
 
+
 Parameter	|	=default (other possible values)
 ---------	| -------------	
-`speechSoftware`	|	`=praat` (`esps`)
-`multipleFiles`	|	`=F` (`T`)
-`removeStopWords`	|	`=F` (`T`)
-`measureUnstressed`	| `=T` (`F`)
-`minVowelDuration` |	`=0.05` (any value >`0`, or `0` to not use)
-`case`	|		`=upper` (`lower`)
-`outputFormat`	|	`=text` (`plotnik`, `both`)
-`outputHeader`	|	`=T` (`F`)
-`formantPredictionMethod`	 | `=mahalanobis` (`default`)
-`measurementPointMethod` |	`=faav`, (`third`, `mid`, `fourth`, `lennig`, `anae`)
-`nFormants`	|	`=5` (an integer typically between `3` and `7`)
-`maxFormant`	|	`=5000` (any integer)
-`windowSize`|	`=0.025`
-`preEmphasis`	|	`=50`
-`nSmoothing`	|	`=12`
-`remeasurement`	|	`=F` (`T`)
-`candidates`	|	`=F` (`T`)
-`vowelSystem`	 |	`=NorthAmerican` (`Phila`)
+  `--candidates` |
+  `--case` | `upper` (`lower`)
+  `--covariances` | `covs.txt`
+  `--formantPredictionMethod` | `mahalanobis` (`default`)
+  `--maxFormant` |  `5000` (but re-set by script if `--formantPredictionMethod mahalanobis)
+  `--means` | `means.txt`
+  `--measurementPointMethod` | `faav` (`fourth,third,mid,lennig,anae,maxint`)
+  `--minVowelDuration` | `0.05`
+  `--multipleFiles` | 
 
 
-For example, here are the contents of a possible configuration file:
 
-	speechSoftware=praat
-	measureUnstressed=F
-	minVowelDuration=0.03
-	formantPredictionMethod=mahalanobis
+  --nFormants NFORMANTS
+                        Specify the order of the LPC analysis to be conducted
+  --noOutputHeader      Don't include output header in text output.
+  --nSmoothing NSMOOTHING
+                        Specifies the number of samples to be used for the
+                        smoothing of the formant tracks.
+  --onlyMeasureStressed
+  --outputFormat {txt,text,plotnik,Plotnik,plt,both}, -o {txt,text,plotnik,Plotnik,plt,both}
+                        Output format. Tab delimited file, plotnik file, or
+                        both.
+  --preEmphasis PREEMPHASIS
+                        The cut-off value in Hz for the application of a 6
+                        dB/octave low-pass filter.
+  --phoneset PHONESET, -p PHONESET
+  --pickle              save vowel measurement information as a picklefile
+  --remeasurement       Do a second pass is performed on the data, using the
+                        speaker's own system as the base of comparison for the
+                        Mahalanobis distance
+  --removeStopWords     Don't measure vowels in stop words.
+  --speechSoftware {praat,Praat,esps,ESPS}
+                        The speech software program to be used for LPC
+                        analysis.
+  --speaker SPEAKER, -s SPEAKER
+                        *.speaker file, if used
+  --stopWords STOPWORDS [STOPWORDS ...]
+                        Words to be excluded from measurement
+  --stopWordsFile STOPWORDSFILE, -t STOPWORDSFILE
+                        file containing words to exclude from analysis
+  --tracks              Write full formant tracks.
+  --vowelSystem {phila,Phila,PHILA,NorthAmerican,simplifiedARPABET}
+                        If set to Phila, a number of vowels will be
+                        reclassified to reflect the phonemic distinctions of
+                        the Philadelphia vowel system.
+  --verbose, -v         verbose output. useful for debugging
+  --windowSize WINDOWSIZE
+                        In sec, the size of the Gaussian window to be used for
+                        LPC analysis.
 
-This file specifies that Praat will be used as the speech analysis program (this line is actually redundant here, since Praat is set internally to be the default speech software), that unstressed vowels will not be measured, that vowels shorter than 30 msec will not be measured, and that the vowel formants will be predicted using the Mahalanobis distance algorithm described in Evanini (2009).
 
-Here is a description of the function of all of the parameters.
+
 
 Parameter | Description
 ----------|------------
