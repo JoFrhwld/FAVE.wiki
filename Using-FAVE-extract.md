@@ -100,22 +100,23 @@ Recode the CMU transcription assuming a Philadelphia sound system.
 
 Here is a list of all of the configuration parameters that can be set by the user in the config file, along with their possible values and the default value that is set internally (the default value is listed first surrounded by asterisks).
 
-
-
-Parameter	|	=default (other possible values)
----------	| -------------	
-  `--candidates` |
-  `--case` | `upper` (`lower`)
-  `--covariances` | `covs.txt`
-  `--formantPredictionMethod` | `mahalanobis` (`default`)
-  `--maxFormant` |  `5000` (but re-set by script if `--formantPredictionMethod mahalanobis)
-  `--means` | `means.txt`
-  `--measurementPointMethod` | `faav` (`fourth,third,mid,lennig,anae,maxint`)
-  `--minVowelDuration` | `0.05`
-  `--multipleFiles` | 
-
-
-
+```
+  --candidates          Return all candidate measurements in output
+  --case {lower,upper}  Return word transcriptions in specified case.
+  --covariances COVARIANCES, -r COVARIANCES
+                        covariances, required for mahalanobis method
+  --formantPredictionMethod {default,mahalanobis}
+                        Formant prediction method
+  --maxFormant MAXFORMANT
+  --means MEANS, -m MEANS
+                        mean values, required for mahalanobis method
+  --measurementPointMethod {fourth,third,mid,lennig,anae,faav,maxint}
+                        Method for determining measurement point
+  --minVowelDuration MINVOWELDURATION
+                        Minimum duration in seconds, below which vowels won't
+                        be analyzed.
+  --multipleFiles       Interpret positional arguments as files of listed
+                        .wav, .txt and output files.
   --nFormants NFORMANTS
                         Specify the order of the LPC analysis to be conducted
   --noOutputHeader      Don't include output header in text output.
@@ -153,7 +154,7 @@ Parameter	|	=default (other possible values)
   --windowSize WINDOWSIZE
                         In sec, the size of the Gaussian window to be used for
                         LPC analysis.
-
+```
 
 
 
