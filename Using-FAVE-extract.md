@@ -109,13 +109,36 @@ Parameter | default (other) | Description
 `--formantPredictionMethod` | `mahalanobis` (`default`)  | Formant prediction method
 `--maxFormant` | `5000` | changed if using mahalanobis method
 `--means` | `means.txt` | mean values, required for mahalanobis method
-`--measurementPointMethod` | `faav` (`fourth,third,mid,lennig,anae,maxint`) | Method for determining measurement point
+`--measurementPointMethod` | `faav` (`fourth, third, mid, lennig, anae, maxint`) | Method for determining measurement point
 `--minVowelDuration` | 0.05 | Minimum duration in seconds, below which vowels won't be analyzed.
 `--multipleFiles` | |Interpret positional arguments as files of listed .wav, .txt and output files.
 `--nFormants` | `5` | Specify the order of the LPC analysis to be conducted
 `--noOutputHeader` |  |    Don't include output header in text output.
+`--nSmoothing` | `12` | Specifies the number of samples to be used for the smoothing of the formant tracks.
+`--onlyMeasureStressed` | | Only measure stressed vowels
 
 
+`--outputFormat` {txt,text,plotnik,Plotnik,plt,both}, -o {txt,text,plotnik,Plotnik,plt,both}
+                        Output format. Tab delimited file, plotnik file, or
+                        both.
+  --preEmphasis PREEMPHASIS
+                        The cut-off value in Hz for the application of a 6
+                        dB/octave low-pass filter.
+  --phoneset PHONESET, -p PHONESET
+  --pickle              save vowel measurement information as a picklefile
+  --remeasurement       Do a second pass is performed on the data, using the
+                        speaker's own system as the base of comparison for the
+                        Mahalanobis distance
+  --removeStopWords     Don't measure vowels in stop words.
+  --speechSoftware {praat,Praat,esps,ESPS}
+                        The speech software program to be used for LPC
+                        analysis.
+  --speaker SPEAKER, -s SPEAKER
+                        *.speaker file, if used
+  --stopWords STOPWORDS [STOPWORDS ...]
+                        Words to be excluded from measurement
+  --stopWordsFile STOPWORDSFILE, -t STOPWORDSFILE
+                        file containing words to exclude from analysis
 ```
   --candidates          Return all candidate measurements in output
   --case {lower,upper}  Return word transcriptions in specified case.
