@@ -27,7 +27,77 @@ The syntax of the config file is as follows:
 value
 ```
 
-I.e., each line contains first the name of the configuration parameter, then '=', then the value that this parameter should take.
+That is, you should include the specific flag one one line, and any value you want to pass to it on the following line. 
+The config file that currently comes with FAVE reads like so:
+
+```
+--outputFormat
+txt
+--speechSoftware
+Praat
+--formantPredictionMethod
+mahalanobis
+--measurementPointMethod
+faav
+--nSmoothing
+12
+--remeasure
+--vowelSystem
+phila
+```
+
+Taking config file item by item:
+
+```
+--outputFormat
+txt
+```
+
+The output format of the data from extract formants should be a tab delimited file.
+
+---
+
+```
+--speechSoftware
+Praat
+```
+
+Use Praat to do the LPC analyses.
+
+---
+
+```
+--formantPredictionMethod
+mahalanobis
+```
+
+Use the mahalanobis method to set the LPC parameters. (Recommended. This is a large part of FAVE's "special sauce".)
+
+---
+
+```
+--nSmoothing
+12
+```
+
+Smooth the formant tracks based on a linear smooth of the 12 adjacent samples.
+
+---
+
+```
+--remeasure
+```
+
+To re-estimate formant values based on the speaker's own distribution of data (recommended).
+
+--- 
+
+```
+--vowelSystem
+phila
+```
+
+Recode the CMU transcription assuming a Philadelphia sound system.
 
 Here is a list of all of the configuration parameters that can be set by the user in the config file, along with their possible values and the default value that is set internally (the default value is listed first surrounded by asterisks).
 
