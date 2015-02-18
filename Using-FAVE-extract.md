@@ -87,7 +87,7 @@ Smooth the formant tracks based on a linear smooth of the 12 adjacent samples.
 --remeasure
 ```
 
-To re-estimate formant values based on the speaker's own distribution of data (recommended).
+Re-estimate formant values based on the speaker's own distribution of data (recommended).
 
 --- 
 
