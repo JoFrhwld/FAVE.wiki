@@ -32,3 +32,7 @@ Type in
 The Terminal should print back
 
     Applications/Praat.app/Contents/MacOS/praat
+
+---
+
+### Back to [[Installing FAVE extract]]
