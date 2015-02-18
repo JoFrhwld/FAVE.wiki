@@ -3,3 +3,5 @@ SoX should be already installed if you followed the directions at [[Downloading 
 ---
 
 ### Back to [[Installing FAVE align]]
+
+### Back to [[Installing FAVE extract]]
