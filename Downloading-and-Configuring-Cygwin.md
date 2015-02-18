@@ -35,3 +35,8 @@ To select a package to be installed, click on `Skip` once so that version number
 - sox: Sound processing toolkit
 
 Click on "Next", and make sure that the option to install dependencies is selected.
+
+
+---
+
+### Back to [[Installing FAVE align]]
