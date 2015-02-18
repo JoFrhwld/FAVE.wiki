@@ -26,7 +26,7 @@ The syntax of the config file is as follows:
 value
 ```
 
-That is, you should include the specific flag one one line, and any value you want to pass to it on the following line. 
+That is, you should include the specific flag on one line, and any value you want to pass to it on the following line. 
 The config file that currently comes with FAVE reads like so:
 
 ```
