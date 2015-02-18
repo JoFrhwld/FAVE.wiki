@@ -75,3 +75,7 @@ Once you're in the `htk` directory, type these commands to compile HTK:
 ## Adding HTK to your PATH
 
 Finally, you need to add `C:\Users\YourUserName\htk\bin.win32` to your PATH variable.
+
+---
+
+### Back to [[Installing FAVE align]]
