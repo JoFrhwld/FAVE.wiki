@@ -20,3 +20,7 @@ On Windows XP, you'll need to install the [Windows XP SP2 Support Tools](http://
 
 ## Checking for success
 To check that this worked, open a new command prompt and type `sox`. If this is successful, it will return information on using SoX, but otherwise it should return "sox is not recognized".
+
+---
+
+### Back to [[Installing FAVE align]]
