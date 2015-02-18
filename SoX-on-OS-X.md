@@ -40,3 +40,5 @@ The Terminal should print back
 ---
 
 ### Back to [[Installing FAVE align]]
+
+## Back to [[Installing FAVE extract]]
