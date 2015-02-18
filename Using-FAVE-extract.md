@@ -120,7 +120,7 @@ Parameter | Value: default (other) | Description
 `--preEmphasis` | `50` | The cut-off value in Hz for the application of a 6 dB/octave low-pass filter.
 `--phoneset` | `cmu_phoneset.txt` |  
 `--pickle` |  | save vowel measurement information as a picklefile
-`--remeasurement` |    | Do a second pass is performed on the data, using the speaker's own system as the base of comparison for the Mahalanobis distance
+`--remeasurement` |    | A second pass is performed on the data, using the speaker's own system as the base of comparison for the Mahalanobis distance
 `--removeStopWords` |  |     Don't measure vowels in stop words.
 `--speechSoftware` | `praat`  (`praat, Praat, esps, ESPS`) | The speech software program to be used for LPC analysis.
 `--speaker` |  `...` | *.speaker file, if used
