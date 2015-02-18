@@ -21,4 +21,6 @@ To check that this worked, open a new command prompt and type `praatcon`. If thi
 
 `Usage: PRAATCON <scriptFileName>`
 
+---
+
 ### Back to [[Installing FAVE extract]]
