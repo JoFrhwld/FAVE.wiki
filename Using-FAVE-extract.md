@@ -98,7 +98,7 @@ phila
 
 Recode the CMU transcription assuming a Philadelphia sound system.
 
-Here is a list of all of the configuration parameters that can be set by the user in the config file, along with their possible values and the default value that is set internally (the default value is listed first surrounded by asterisks). Any parameters without values provided in the value column are True/False flags. If they are present, they trigger the behavior in the description column. If they are absent, they don't.
+Here is a list of all of the configuration parameters that can be set by the user in the config file, along with their possible values and the default value that is set internally. Any parameters without values provided in the value column are True/False flags. If they are present, they trigger the behavior in the description column. If they are absent, they don't.
 
 
 Parameter | Value: default (other) | Description
