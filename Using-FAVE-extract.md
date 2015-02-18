@@ -110,7 +110,7 @@ Parameter | Value: default (other) | Description
 `--maxFormant` | `5000` | changed if using mahalanobis method
 `--means` | `means.txt` | mean values, required for mahalanobis method
 `--measurementPointMethod` | `faav` (`fourth, third, mid, lennig, anae, maxint`) | Method for determining measurement point
-`--minVowelDuration` | 0.05 | Minimum duration in seconds, below which vowels won't be analyzed.
+`--minVowelDuration` | `0.05` | Minimum duration in seconds, below which vowels won't be analyzed.
 `--multipleFiles` | |Interpret positional arguments as files of listed .wav, .txt and output files.
 `--nFormants` | `5` | Specify the order of the LPC analysis to be conducted
 `--noOutputHeader` |  |    Don't include output header in text output.
