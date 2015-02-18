@@ -37,3 +37,6 @@ The Terminal should print back
 
     Applications/sox-14.4.1/sox
 
+---
+
+### Back to [[Installing FAVE align]]
