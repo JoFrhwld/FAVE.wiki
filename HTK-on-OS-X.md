@@ -78,3 +78,5 @@ Now run the following lines of code
     sudo make install
 
 You'll be asked to enter your administrative password after that last line of code.
+
+Back to [[Installing FAVE align]]
