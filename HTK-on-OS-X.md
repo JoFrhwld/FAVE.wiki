@@ -79,4 +79,6 @@ Now run the following lines of code
 
 You'll be asked to enter your administrative password after that last line of code.
 
-Back to [[Installing FAVE align]]
+---
+
+### Back to [[Installing FAVE align]]
