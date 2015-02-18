@@ -6,6 +6,8 @@ FAVE-extract now relies on numpy. We recommend installing numpy using the `pip` 
 python get-pip.py
 ```
 
+After the script finishes running, run the following line:
+
 ```
 pip install numpy
 ```
