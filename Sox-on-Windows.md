@@ -24,3 +24,5 @@ To check that this worked, open a new command prompt and type `sox`. If this is 
 ---
 
 ### Back to [[Installing FAVE align]]
+
+### Back to [[Installing FAVE extract]]
