@@ -20,3 +20,5 @@ On Windows XP, you'll need to install the [Windows XP SP2 Support Tools](http://
 To check that this worked, open a new command prompt and type `praatcon`. If this is successful, it should return:
 
 `Usage: PRAATCON <scriptFileName>`
+
+### Back to [[Installing FAVE extract]]
