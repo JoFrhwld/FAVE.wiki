@@ -6,21 +6,21 @@ After downloading Praat from its website (http://www.fon.hum.uva.nl/praat/) and 
     cd ~
     ls -a
 
-Look towards the top of the list for a file called `.bash_login` or `.bash_profile`.
+Look towards the top of the list for a file called `.bash_profile`.
 If there isn't one, you can create it by typing
 
-    touch .bash_login
+    touch .bash_profile
 
 Open the file:
     
-    open .bash_login
+    open .bash_profile
 
 Add the following line to the end of the file.
 
     export PATH=$PATH:/Applications/Praat.app/Contents/MacOS
 
 If you put Praat in a directory other than `/Applications`, change this line accordingly.
-Save and close `.bash_login`
+Save and close `.bash_profile`
 
 ## Checking for success
 
