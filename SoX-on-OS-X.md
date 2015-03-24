@@ -11,6 +11,7 @@ Download `sox-14.4.1-macosx.zip` from the Sourceforge page, unzip it, and put th
     ls -a
 
 Look towards the top of the list for a file called `.bash_profile`.[1]
+
 If there isn't one, you can create it by typing
 
     touch .bash_profile
@@ -26,6 +27,8 @@ Add the following line to the end of the file.
 If you put the SoX folder in a directory other than `/Applications`, change this line accordingly.
 Save and close `.bash_profile`
 
+[1] Note: You may instead find a .bash_login file. If you already have a .bash_login but NOT a .bash_profile, you can add the sox path to .bash_login instead. However, if in future you create a .bash_profile it will take precedence, so anything in .bash_login will be ignored.
+
 ## Checking for success
 
 Close and reopen the Terminal window.
@@ -36,9 +39,6 @@ Type in
 The Terminal should print back
 
     Applications/sox-14.4.1/sox
-
-
-[1] Note: You may instead find a .bash_login file. If you already have a .bash_login but NOT a .bash_profile, you can add the sox path to .bash_login instead. However, if in future you create a .bash_profile it will take precedence, so anything in .bash_login will be ignored.
 
 ---
 
