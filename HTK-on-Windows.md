@@ -54,7 +54,7 @@ You'll need to register (free) with HTK to download it. Visit http://htk.eng.cam
 
 Download the file `HTK source code (zip archive for Windows users)` from here: http://htk.eng.cam.ac.uk/download.shtml with the username and password that you registered.
 
-Unzip the contents and put them in a directory that won't change (e.g., a C:\Users\YourUserName\htk folder). Before installing HTK, you'll need to fix it using these instructions: http://github.com/JoFrhwld/FAVE/wiki/HTK-on-OS-X#fixing-htk-source
+Unzip the contents and put them in a directory that won't change (e.g., a C:\Users\YourUserName\htk folder). Before installing HTK, you'll need to fix it using these instructions: http://github.com/JoFrhwld/FAVE/wiki/HTK-3.4.1#fixing-htk-source
 
 ## Installing HTK
 
