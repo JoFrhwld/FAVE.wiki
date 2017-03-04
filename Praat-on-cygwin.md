@@ -12,7 +12,7 @@ Either in emacs, vim, or [Notepad++](http://notepad-plus-plus.org/), edit your .
 
 Add this to the bottom of your bash profile:
 
-    export PATH=$PATH:cygdrive/c/Users/username/Praatcon/
+    export PATH=$PATH:/cygdrive/c/Users/username/Praatcon/
 
 ---
 
