@@ -31,7 +31,7 @@ To select a package to be installed, click on `Skip` once so that version number
 - gcc-g++: GNU Compiler Collection (C++)
 - make: The GNU version of the 'make' utility
 - git: Distributed version control system
-- python-numpy: Python scientific computing module
+- python2-numpy: Python scientific computing module
 - sox: Sound processing toolkit
 
 Click on "Next", and make sure that the option to install dependencies is selected.
