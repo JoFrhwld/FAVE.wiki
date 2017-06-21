@@ -22,7 +22,7 @@ Type `path` into the command prompt and it should return your PATH variable (`PA
 
 Type `path` again, and it should return the same list of directories as before, but with the string `;C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin` added to the very end. If it returns anything else (e.g., if it only returns the VC\bin directory), **don't** proceed to the next step (close the command prompt window and start over). If it returns the same list plus your VS directory, you can add VS permanently by using the `setx` command instead of `set`:
 
-`setx PATH=%PATH%;C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin`
+`setx PATH "%PATH%;C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin"`
 
 On Windows XP, you'll need to install the [Windows XP SP2 Support Tools](http://www.microsoft.com/downloads/details.aspx?FamilyId=49AE8576-9BB9-4126-9761-BA8011FABF38&displaylang=en) before you can do this.
 
