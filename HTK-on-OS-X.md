@@ -15,6 +15,9 @@ If you are not sure whether you have a C compiler installed, open the Terminal a
 
 If you see `-bash: gcc: command not found`, then you need to install the C compiler. 
 
+### macOS Catalina (10.15)
+As of September 2020, the ability to install xcode from the command line is broken (see [discussion at Homebrew project](https://discourse.brew.sh/t/getting-error-on-mac-download-not-currently-available-from-the-software-update-server/8843/16)). The best workaround is to manually download and install "Command Line Tools for Xcode 12" from Apple's website at https://developer.apple.com/download/more/ similar to the instructions for OS X 10.8 below.
+
 ### OS X Mavericks (10.9)
 In OS X Mavericks (10.9), installation of command line tools has been greatly simplified.
 If you are running Mavericks, just open the Terminal application and type
