@@ -18,6 +18,32 @@ Type `path` again, and it should return the same list of directories as before, 
 
 On Windows XP, you'll need to install the [Windows XP SP2 Support Tools](http://www.microsoft.com/downloads/details.aspx?FamilyId=49AE8576-9BB9-4126-9761-BA8011FABF38&displaylang=en) before you can do this.
 
+
+## Adding Sox to Path Alternate version -- GUI Method
+
+• Open The start Menu and search for `Edit the system environment variables`
+
+![image](https://user-images.githubusercontent.com/68386555/188912105-0a6c0876-d30f-408b-aef1-26c10e3bfac6.png)
+
+• Click the first entry
+
+• On the page that comes up click the entry `Environment Variables`
+
+![image](https://user-images.githubusercontent.com/68386555/188912648-f31d2594-672f-4a27-a088-9551e3a561ea.png)
+
+Then page that comes up should look like this.
+
+![image](https://user-images.githubusercontent.com/68386555/188913330-5ce675b9-ed7f-4644-81d7-5f08ff881006.png)
+
+Under the `User Variables` Section look for an entry called `Path`
+
+![image](https://user-images.githubusercontent.com/68386555/188913986-654ac511-246c-48dd-82c7-07c8a3af2c57.png)
+
+Select the entry and click `Edit`
+
+Another window will show up with a list of entries.
+
+
 ## Checking for success
 To check that this worked, open a new command prompt and type `sox`. If this is successful, it will return information on using SoX, but otherwise it should return "sox is not recognized".
 
