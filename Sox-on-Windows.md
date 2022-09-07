@@ -43,6 +43,13 @@ Select the entry and click `Edit`
 
 Another window will show up with a list of entries.
 
+![image](https://user-images.githubusercontent.com/68386555/188914759-2899e66a-2b46-44a7-b69b-faf8d436f3c6.png)
+
+Click new and add the path to sox.
+
+![image](https://user-images.githubusercontent.com/68386555/188914881-a178e433-7da2-4967-8c22-285415d8aaf9.png)
+
+Click `ok` and repeat the procedure for the system Variables section.
 
 ## Checking for success
 To check that this worked, open a new command prompt and type `sox`. If this is successful, it will return information on using SoX, but otherwise it should return "sox is not recognized".
