@@ -73,7 +73,31 @@ Now, open the Terminal application, and navigate to the htk, folder, which is pr
 
     cd ~/Downloads/htk
 
-Now run the following lines of code
+If you've got a new M1 or M2 machine (with an ARM processor rather than an Intel processor), you need to do two extra steps:
+
+1. Run the following command:
+
+```
+sed -i -e 's|^#include <malloc.h>$|/*#include <malloc.h>*/|g' HTKLib/strarr.c
+```
+
+2. Edit the file called *configure* and insert the following lines at line 5561 (i.e. just before the line that says `esac`): 
+
+```
+        arm*darwin*)
+                CFLAGS="-Wno-implicit-function-declaration -D'ARCH=\"darwin\"' $CFLAGS"
+                ARCH=darwin
+                Objcopy=echo
+                PRILF="-x"
+                CPU=darwin
+                SHRLF="-shared"
+                LIBEXT=dylib
+        ;;
+```
+
+Save your changes to the *configure* file.
+
+Now (regardless of whether you're using an ARM or Intel system) run the following lines of code
 
     export CPPFLAGS=-UPHNALG
     ./configure --without-x --disable-hslab
